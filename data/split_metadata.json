@@ -1,0 +1,19 @@
+{
+  "data_run_id": "4cebbd513d0346fdbe2ebceaa3682a28",
+  "arquivos": {
+    "train": {
+      "caminho": "data/train.csv",
+      "md5": "2b8e520b6c6b4eb0d0e0ef17a89810ce"
+    },
+    "valid": {
+      "caminho": "data/valid.csv",
+      "md5": "7ff199dafa952b1fb6634da7148da6e6"
+    },
+    "test": {
+      "caminho": "data/test.csv",
+      "md5": "9b8f34bcf490b7c24f431a580bbd33d7"
+    }
+  },
+  "corte_treino": "2009-09",
+  "corte_val": "2009-12"
+}
